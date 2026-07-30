@@ -25,7 +25,8 @@ stores the monitored endpoint configuration and the latest machine-readable
 snapshot. The Wiki report is a readable projection of those files.
 
 The report includes a relay directory, URL-pattern measurements, short-window
-stability, first-chunk latency, and post-startup 1 MiB stream speed.
+stability, response latency, first-chunk latency, and post-startup 1 MiB stream
+speed.
 Its legend explains every status and pattern symbol.
 
 Relay availability is best-effort and vantage-dependent. JerryProxy always
